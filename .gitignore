@@ -1,0 +1,20 @@
+﻿# Data
+/database.sqlite
+*.sqlite
+
+# Model artifacts
+/artifacts/
+catboost_info/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
